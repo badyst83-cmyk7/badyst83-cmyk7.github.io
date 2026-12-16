@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KLBA 대한로컬밴드협회 · 공식 허브</title>
+<meta name="description" content="대한로컬밴드협회(KLBA) 공식 소개 페이지. 전국 15개 밴드와 공연장·공지·지원사업·공연 소식을 한곳에서 만나는 KLBA 통합 허브와 프로젝트 바로가기를 안내합니다.">
+<meta name="theme-color" content="#e8edf3">
+<meta name="google-adsense-account" content="ca-pub-4592440740305487">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4592440740305487" crossorigin="anonymous"></script>
+<style>
+:root {
+  --bg: #e8edf3;
+  --surface: #f8fafc;
+  --surface-2: #eef2f7;
+  --ink: #1b2432;
+  --muted: #5c6b80;
+  --line: #d6dde8;
+  --line-strong: #c3cddd;
+  --accent: #ec4899;
+  --accent-soft: #fde7f1;
+  --accent-ink: #be185d;
+  --blue: #2563eb;
+  --blue-deep: #1d4ed8;
+  --blue-soft: #dbeafe;
+  --blue-tint: #eef4fd;
+  --mint: #0d9488;
+  --mint-soft: #d1fae5;
+  --mint-tint: #e6faf5;
+  --gold: #b45309;
+  --indigo: #4338ca;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+a { color: inherit; }
+
+.topbar {
+  position: sticky; top: 0; z-index: 30;
+  min-height: 60px;
+  background: rgba(248, 250, 252, 0.96);
+  backdrop-filter: blur(16px) saturate(1.3);
+  border-bottom: 1px solid var(--line);
+  padding: 0 18px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+}
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; min-width: 0; }
+.brand-mark {
+  font-family: 'Barlow Condensed', 'Do Hyeon', 'Arial Narrow', sans-serif;
+  font-size: 22px; font-weight: 800; letter-spacing: 0.09em; line-height: 1; color: var(--ink);
+}
+.brand-sub {
+  font-size: 16px; font-weight: 700; letter-spacing: -0.03em; line-height: 1;
+  padding-left: 10px; border-left: 1px solid var(--line-strong); white-space: nowrap; color: var(--ink);
+}
+.topnav { display: flex; gap: 4px; font-size: 14px; font-weight: 600; color: var(--muted); }
+.topnav a { text-decoration: none; padding: 8px 10px; border-radius: 10px; }
+.topnav a:hover { background: var(--surface-2); color: var(--ink); }
+@media (max-width: 640px) { .topnav { display: none; } }
+
+.wrap { max-width: 980px; margin: 0 auto; padding: 0 18px; }
+
+.hero {
+  padding: 56px 0 28px;
+  text-align: center;
+}
+.eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--blue-soft); color: var(--blue-deep);
+  font-size: 13px; font-weight: 700; letter-spacing: 0.02em;
+  padding: 6px 14px; border-radius: 999px;
+  margin-bottom: 18px;
+}
+.hero h1 {
+  margin: 0 0 14px;
+  font-size: clamp(30px, 6vw, 48px);
+  line-height: 1.18;
+  letter-spacing: -0.045em;
+  font-weight: 800;
+}
+.hero h1 .accent { color: var(--accent-ink); }
+.hero p {
+  max-width: 640px; margin: 0 auto;
+  font-size: clamp(15px, 2.4vw, 18px);
+  color: var(--muted);
+  word-break: keep-all;
+}
+
+.jump-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 18px;
+  margin: 22px 0 36px;
+}
+@media (max-width: 680px) { .jump-grid { grid-template-columns: 1fr; } }
+
+.jump-card {
+  position: relative;
+  display: flex; flex-direction: column; gap: 10px;
+  text-decoration: none;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 26px 24px 24px;
+  box-shadow: 0 10px 26px rgba(27, 36, 50, 0.06);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  overflow: hidden;
+}
+.jump-card::before {
+  content: ''; position: absolute; left: 0; right: 0; top: 0; height: 5px;
+  background: var(--card-accent, var(--blue));
+}
+.jump-card:hover, .jump-card:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 34px rgba(27, 36, 50, 0.12);
+  border-color: var(--line-strong);
+  outline: none;
+}
+.jump-card.hub { --card-accent: var(--accent); }
+.jump-card.vn { --card-accent: var(--mint); }
+.jump-badge {
+  align-self: flex-start;
+  font-size: 12px; font-weight: 700; letter-spacing: 0.02em;
+  padding: 4px 10px; border-radius: 999px;
+}
+.jump-card.hub .jump-badge { background: var(--accent-soft); color: var(--accent-ink); }
+.jump-card.vn .jump-badge { background: var(--mint-soft); color: #0f766e; }
+.jump-card h2 {
+  margin: 2px 0 0;
+  font-size: clamp(19px, 3vw, 23px);
+  letter-spacing: -0.035em;
+  line-height: 1.3;
+  font-weight: 800;
+}
+.jump-card p { margin: 0; color: var(--muted); font-size: 15px; word-break: keep-all; }
+.jump-go {
+  margin-top: 8px;
+  display: inline-flex; align-items: center; gap: 6px;
+  font-weight: 800; font-size: 15px;
+}
+.jump-card.hub .jump-go { color: var(--accent-ink); }
+.jump-card.vn .jump-go { color: #0f766e; }
+.jump-url {
+  font-size: 12px; color: var(--muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  background: var(--surface-2);
+  padding: 6px 10px; border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+
+section.block {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 28px 26px;
+  margin: 0 0 22px;
+}
+section.block h2 {
+  margin: 0 0 12px;
+  font-size: clamp(20px, 3.4vw, 26px);
+  letter-spacing: -0.04em;
+  font-weight: 800;
+}
+section.block p { margin: 0 0 12px; color: var(--ink); word-break: keep-all; }
+section.block p.lead { color: var(--muted); }
+section.block p:last-child { margin-bottom: 0; }
+
+.facts {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px;
+}
+@media (max-width: 640px) { .facts { grid-template-columns: 1fr; } }
+.fact {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 16px 16px 14px;
+}
+.fact strong { display: block; font-size: 20px; font-weight: 800; letter-spacing: -0.03em; }
+.fact span { font-size: 14px; color: var(--muted); }
+.fact.pink strong { color: var(--accent-ink); }
+.fact.blue strong { color: var(--blue-deep); }
+.fact.teal strong { color: #0f766e; }
+
+.team-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.team-chips span {
+  font-size: 14px; font-weight: 700;
+  background: var(--blue-tint); color: var(--blue-deep);
+  border: 1px solid var(--blue-soft);
+  border-radius: 999px; padding: 6px 13px;
+}
+
+.feature-list { margin: 12px 0 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.feature-list li {
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 14px;
+  font-size: 15px;
+  word-break: keep-all;
+}
+.feature-list li b { color: var(--ink); }
+
+.vn-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 14px; }
+@media (max-width: 640px) { .vn-list { grid-template-columns: 1fr; } }
+.vn-list div {
+  background: var(--mint-tint);
+  border: 1px solid #bdeee2;
+  border-radius: 14px;
+  padding: 12px 14px;
+  font-size: 15px;
+  word-break: keep-all;
+}
+.vn-list b { display: block; margin-bottom: 2px; color: #0f766e; }
+
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  text-decoration: none; font-weight: 800; font-size: 15px;
+  padding: 12px 20px; border-radius: 12px;
+  transition: filter 0.15s ease, transform 0.15s ease;
+}
+.btn:hover { filter: brightness(0.96); transform: translateY(-1px); }
+.btn.pink { background: var(--accent); color: #fff; }
+.btn.teal { background: var(--mint); color: #fff; }
+.btn.ghost { background: var(--surface-2); color: var(--ink); border: 1px solid var(--line-strong); }
+
+footer {
+  padding: 26px 0 44px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+footer .foot-brand {
+  font-family: 'Barlow Condensed', 'Do Hyeon', 'Arial Narrow', sans-serif;
+  font-weight: 800; letter-spacing: 0.08em; font-size: 16px; color: var(--ink);
+  margin-bottom: 6px;
+}
+footer a { text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="KLBA 대한로컬밴드협회 홈">
+    <span class="brand-mark">KLBA</span>
+    <span class="brand-sub">대한로컬밴드협회</span>
+  </a>
+  <nav class="topnav" aria-label="페이지 안내">
+    <a href="#about">협회 소개</a>
+    <a href="#teams">소속 밴드</a>
+    <a href="#hub">통합 허브</a>
+    <a href="#vn">베트남 가수 만들기</a>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="wrap">
+    <section class="hero">
+      <div class="eyebrow">KLBA · 대한로컬밴드협회 공식 페이지</div>
+      <h1>지역 밴드의 무대를 넓히는<br><span class="accent">대한로컬밴드협회</span></h1>
+      <p>대한로컬밴드협회(KLBA)는 지역을 기반으로 활동하는 밴드들이 함께 모여 공연·소식·지원사업을 나누고, 더 많은 관객과 만날 수 있도록 돕는 협회입니다.</p>
+    </section>
+
+    <div class="jump-grid">
+      <a class="jump-card hub" href="https://badyst83-cmyk7.github.io/klba-hub/">
+        <span class="jump-badge">KLBA 공식 통합 허브</span>
+        <h2>KLBA 대한로컬밴드협회<br>통합 허브 바로가기</h2>
+        <p>소속 15개 밴드의 소식, 협회 공지, 공연장 소식, 공연 캘린더, 지원사업 정보를 한곳에서 확인하세요.</p>
+        <span class="jump-go">통합 허브 열기 →</span>
+        <span class="jump-url">https://badyst83-cmyk7.github.io/klba-hub/</span>
+      </a>
+      <a class="jump-card vn" href="https://badyst83-cmyk7.github.io/vn-studio/">
+        <span class="jump-badge">협회 연계 프로젝트</span>
+        <h2>베트남 가수 만들기<br>바로가기</h2>
+        <p>베트남어 표현과 베트남 노래를 익히며 음악 활동의 무대를 넓혀 가는 학습·연습 프로젝트입니다.</p>
+        <span class="jump-go">베트남 가수 만들기 열기 →</span>
+        <span class="jump-url">https://badyst83-cmyk7.github.io/vn-studio/</span>
+      </a>
+    </div>
+
+    <section class="block" id="about">
+      <h2>협회 소개</h2>
+      <p class="lead">대한로컬밴드협회는 각 지역의 라이브 무대를 지키고 키워 온 밴드들이 모인 협회입니다. 서로의 공연과 활동을 알리고, 공연장·지역 문화계와의 협력으로 지역 밴드가 안정적으로 활동할 수 있는 환경을 만들어 갑니다.</p>
+      <p>협회는 소속 밴드의 신보·공연 소식을 모아 전달하고, 협회 공지와 구인구직, 지원사업 공고를 정리해 공유합니다. 또한 협회 공연과 행사를 기획하며, 지역 공연장과 함께 라이브 씬의 정보를 나누고 있습니다.</p>
+      <div class="facts">
+        <div class="fact pink"><strong>15팀</strong><span>소속 지역 밴드</span></div>
+        <div class="fact blue"><strong>4곳</strong><span>협력 공연장 소식</span></div>
+        <div class="fact teal"><strong>1곳</strong><span>통합 허브에서 모든 소식</span></div>
+      </div>
+    </section>
+
+    <section class="block" id="teams">
+      <h2>소속 밴드 15팀</h2>
+      <p class="lead">각 팀의 프로필과 최신 소식, 공연 일정은 통합 허브의 <b>소속밴드소식</b>에서 바로 만나볼 수 있습니다.</p>
+      <div class="team-chips">
+        <span>RUNE</span><span>HASE</span><span>MADKEEN</span><span>1WATT</span><span>MUUM</span>
+        <span>SURPLUS</span><span>Big9</span><span>Adress</span><span>로건</span><span>브레이크오브데이</span>
+        <span>비브라인</span><span>갓진동</span><span>레미디</span><span>끈</span><span>클로젯라디오</span>
+      </div>
+    </section>
+
+    <section class="block" id="hub">
+      <h2>KLBA 통합 허브에서 할 수 있는 것</h2>
+      <ul class="feature-list">
+        <li><b>소속밴드소식</b> — 15팀의 신보, 공연, 활동 소식을 앨범형 카드로 한눈에 보고 원문으로 이동합니다.</li>
+        <li><b>협회소개 · 협회소식 · 공지사항</b> — 협회의 주요 행사와 공지, 새 소식을 정리해 전합니다.</li>
+        <li><b>공연장소식 · 공연 캘린더</b> — 협력 공연장의 월간 일정과 다가오는 공연 일정을 확인합니다.</li>
+        <li><b>지원사업 · 구인구직</b> — 밴드와 음악인에게 열린 지원사업 공고와 구인 정보를 모아 소개합니다.</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn pink" href="https://badyst83-cmyk7.github.io/klba-hub/">KLBA 통합 허브 바로가기 →</a>
+      </div>
+    </section>
+
+    <section class="block" id="vn">
+      <h2>베트남 가수 만들기</h2>
+      <p class="lead">베트남어와 베트남 노래를 익히며 한국과 베트남의 음악을 잇는 활동을 준비하는 연습 프로젝트입니다. 일상 표현 학습부터 노래 연습까지, 매일 조금씩 따라 할 수 있도록 구성했습니다.</p>
+      <div class="vn-list">
+        <div><b>베트남어 학습</b>발음·표현·문장을 단계별로 익히는 연습</div>
+        <div><b>베트남 노래 익히기</b>가사와 발음을 함께 보며 노래로 복습</div>
+        <div><b>매일 연습</b>짧게라도 꾸준히 이어 갈 수 있는 학습 도구</div>
+        <div><b>무대 확장</b>베트남 음악 활동을 위한 준비를 한곳에서</div>
+      </div>
+      <div class="cta-row">
+        <a class="btn teal" href="https://badyst83-cmyk7.github.io/vn-studio/">베트남 가수 만들기 바로가기 →</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-brand">KLBA · 대한로컬밴드협회</div>
+    <div>© 2026 대한로컬밴드협회 (Korea Local Band Association)</div>
+    <div style="margin-top:6px">
+      <a href="https://badyst83-cmyk7.github.io/klba-hub/">KLBA 통합 허브</a>
+      &nbsp;·&nbsp;
+      <a href="https://badyst83-cmyk7.github.io/vn-studio/">베트남 가수 만들기</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
